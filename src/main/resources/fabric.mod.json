@@ -1,27 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "addon-template",
+  "id": "word-reverser",
   "version": "${version}",
-  "name": "Addon Template",
-  "description": "An addon template for Meteor Client addons.",
+  "name": "Word Reverser",
+  "description": "A Meteor Client addon that reverses whitelisted words in chat messages.",
   "authors": [
-    "seasnail"
+    "caleb"
   ],
-  "contact": {
-    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
-  },
   "icon": "assets/template/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
-      "com.example.addon.AddonTemplate"
+      "com.caleb.wordreverse.WordReverseAddon"
     ]
   },
   "mixins": [
-    "addon-template.mixins.json"
+    "word-reverser.mixins.json"
   ],
   "custom": {
-    "meteor-client:color": "225,25,25",
+    "meteor-client:color": "100,180,255",
     "modmenu": {
       "parent": {
         "id": "meteor-client"
